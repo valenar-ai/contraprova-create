@@ -1,0 +1,4 @@
+# Checagem literal das fontes do roteiro: id<TAB>url<TAB>trecho (um trecho curto que está na fonte, copiado dela).
+# Rode: python -I conferir_fontes.py <pasta do episódio>   (resultado em checagem-resultado.txt)
+# Se der FALTA num trecho que está na fonte, comece o trecho depois do símbolo especial (∼, ≈, sobrescritos).
+id	url	trecho

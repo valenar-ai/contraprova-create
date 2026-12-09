@@ -1,0 +1,4 @@
+interface:
+  display_name: "Contraprova Create"
+  short_description: "Crie e lance um canal no YouTube com evidência"
+  default_prompt: "Use $contraprova-create para estudar uma ideia de canal no YouTube e recomendar nicho, país e nome."

@@ -1,0 +1,11 @@
+{
+  "planta específica": "\\b(monstera|pothos|jiboia|calathea|ficus|sansevieria|zamioculca|samambaia|suculentas?)\\b",
+  "salvar ou reviver": "\\b(save|saving|revive|reviving|dying|rescue|salvar|morrendo|recuperar)\\b",
+  "erros": "\\b(mistakes?|wrong|erros?)\\b",
+  "iniciante": "\\b(beginners?|iniciantes?)\\b",
+  "luz": "\\b(light|sunlight|shade|luz|sombra)\\b",
+  "rega": "\\b(water|watering|regar|rega)\\b",
+  "pragas": "\\b(pests?|bugs?|gnats?|pragas?|cochonilhas?)\\b",
+  "vaso e substrato": "\\b(repot|repotting|soil|pots?|vasos?|substrato|terra)\\b",
+  "lista numérica": "^\\d+\\s"
+}

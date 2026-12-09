@@ -1,0 +1,8 @@
+{
+  "luz": "light|sun|shade|luz|sol|sombra",
+  "rega": "water|watering|regar|rega",
+  "pragas e fungos": "pest|bug|gnat|fung|praga|cochonilha",
+  "folha amarela ou marrom": "yellow|brown|amarel|marrom|queimad",
+  "vaso e substrato": "repot|soil|pot|vaso|substrato|terra",
+  "pets": "cat|dog|pet|gato|cachorro"
+}

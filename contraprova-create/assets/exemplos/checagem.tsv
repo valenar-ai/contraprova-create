@@ -1,0 +1,6 @@
+# Exemplo real, para ver a ferramenta funcionar: copie para uma pasta e rode
+#   python -I conferir_fontes.py <pasta>
+# Trechos copiados das páginas oficiais em 08/12/2026; se a página mudar, o resultado vira FALTA (e é isso que se quer saber).
+id	url	trecho
+F01	https://support.google.com/youtube/answer/72851?hl=en	2-Step Verification is turned on
+F02	https://support.google.com/youtube/answer/9884579?hl=en	minimum length for video chapters is 10 seconds

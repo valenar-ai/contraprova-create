@@ -1,0 +1,36 @@
+{
+  "_nota": "Exemplo fictício para adaptar: plantas de interior em quatro mercados. Os títulos desse nicho não citam o país, então o filtro de título é o mesmo nos mercados em inglês (references/pesquisa.md §3, 'Título sem país'). Troque as consultas pelas que saírem do autocompletar de cada mercado e registre de onde veio cada uma.",
+  "duracao_min_s": 360,
+  "resultados": 40,
+  "filtro_este_ano": true,
+  "titulo_original": true,
+  "limiar_hit": 100000,
+  "limiar_canal": 50000,
+  "canal_pequeno": 15000,
+  "mercados": {
+    "EUA": {
+      "gl": "US", "hl": "en",
+      "filtro_titulo": "\\b(plant|plants|houseplant|houseplants|monstera|pothos)\\b",
+      "consultas": ["houseplant care for beginners", "how to save a dying houseplant", "low light houseplants",
+                    "houseplant mistakes", "repotting houseplants"]
+    },
+    "Reino Unido": {
+      "gl": "GB", "hl": "en-GB",
+      "filtro_titulo": "\\b(plant|plants|houseplant|houseplants|monstera|pothos)\\b",
+      "consultas": ["houseplant care uk", "how to revive a houseplant", "best houseplants for dark rooms",
+                    "houseplant mistakes", "repotting houseplants"]
+    },
+    "Austrália": {
+      "gl": "AU", "hl": "en-AU",
+      "filtro_titulo": "\\b(plant|plants|houseplant|houseplants|monstera|pothos)\\b",
+      "consultas": ["indoor plants australia", "how to save a dying indoor plant", "low light indoor plants",
+                    "indoor plant mistakes"]
+    },
+    "Brasil": {
+      "gl": "BR", "hl": "pt-BR",
+      "filtro_titulo": "\\b(planta|plantas|jiboia|samambaia|suculenta|suculentas)\\b",
+      "consultas": ["como cuidar de plantas dentro de casa", "planta morrendo o que fazer", "plantas para pouca luz",
+                    "erros com plantas", "como trocar planta de vaso"]
+    }
+  }
+}

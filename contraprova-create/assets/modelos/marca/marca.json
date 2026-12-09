@@ -1,0 +1,24 @@
+{
+  "nome": "{{NOME}}",
+  "slogan": "Troque por uma frase curta (número só com fonte).",
+  "monograma": "{{INICIAIS}}",
+  "simbolo": null,
+  "cores": {
+    "fundo": "#14171C",
+    "superficie": "#232830",
+    "texto": "#F2F4F7",
+    "secundaria": "#8E9AAB",
+    "destaque": "#FFB000"
+  },
+  "fontes": {
+    "titulo": "fonts/Montserrat-Black.otf",
+    "texto": "fonts/Montserrat-Bold.otf"
+  },
+  "banner": {
+    "linha_extra": "TEMA UM · TEMA DOIS · TEMA TRÊS"
+  },
+  "thumbs": [
+    {"arquivo": "thumb-modelo-1.jpg", "texto": "TEXTO CURTO AQUI", "destaque": "AQUI", "selo": "EP 01"}
+  ],
+  "selo_canto": "superior-esquerdo"
+}
